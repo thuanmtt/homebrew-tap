@@ -1,6 +1,6 @@
 cask "caffeinate" do
-  version "0.1.0"
-  sha256 "1f383f646465a8758450274ed067397f09975dbca915954728ac696a761d014b"
+  version "0.1.1"
+  sha256 "83fedba3855b2ed237b93adde724625de9b1e2f39cbb369d90e1d29ec7bad9db"
 
   url "https://github.com/thuanmtt/caffeinate/releases/download/v#{version}/Caffeinate-#{version}.zip"
   name "Caffeinate"
